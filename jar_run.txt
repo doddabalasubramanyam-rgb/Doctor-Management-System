@@ -1,0 +1,62 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.3)
+
+2026-02-21T12:47:49.908+05:30  INFO 23776 --- [Hospital] [           main] c.example.Hospital.HospitalApplication   : Starting HospitalApplication v0.0.1-SNAPSHOT using Java 25.0.1 with PID 23776 (C:\Users\DELL\Downloads\hms\backend\Hospital\target\Hospital-0.0.1-SNAPSHOT.jar started by DELL in C:\Users\DELL\Downloads\hms\backend\Hospital)
+2026-02-21T12:47:49.912+05:30  INFO 23776 --- [Hospital] [           main] c.example.Hospital.HospitalApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-21T12:47:50.462+05:30  INFO 23776 --- [Hospital] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-21T12:47:50.513+05:30  INFO 23776 --- [Hospital] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 41 ms. Found 3 JPA repository interfaces.
+2026-02-21T12:47:51.005+05:30  INFO 23776 --- [Hospital] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-02-21T12:47:51.017+05:30  INFO 23776 --- [Hospital] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-21T12:47:51.017+05:30  INFO 23776 --- [Hospital] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-02-21T12:47:51.042+05:30  INFO 23776 --- [Hospital] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1084 ms
+2026-02-21T12:47:51.192+05:30  INFO 23776 --- [Hospital] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-21T12:47:51.227+05:30  INFO 23776 --- [Hospital] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-02-21T12:47:51.584+05:30  INFO 23776 --- [Hospital] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-21T12:47:51.606+05:30  INFO 23776 --- [Hospital] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-21T12:47:51.852+05:30  INFO 23776 --- [Hospital] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7b2d58e6
+2026-02-21T12:47:51.853+05:30  INFO 23776 --- [Hospital] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-21T12:47:51.910+05:30  INFO 23776 --- [Hospital] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/hospital_db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: hospital_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-21T12:47:52.571+05:30  INFO 23776 --- [Hospital] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-21T12:47:52.634+05:30  INFO 23776 --- [Hospital] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-21T12:47:52.699+05:30  INFO 23776 --- [Hospital] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-21T12:47:52.800+05:30  WARN 23776 --- [Hospital] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-21T12:47:52.811+05:30  INFO 23776 --- [Hospital] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-02-21T12:47:53.024+05:30  WARN 23776 --- [Hospital] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-02-21T12:47:53.025+05:30  INFO 23776 --- [Hospital] [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-21T12:47:53.028+05:30  INFO 23776 --- [Hospital] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-21T12:47:53.033+05:30  INFO 23776 --- [Hospital] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-21T12:47:53.040+05:30  INFO 23776 --- [Hospital] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-02-21T12:47:53.050+05:30 ERROR 23776 --- [Hospital] [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
